@@ -1,0 +1,30 @@
+{
+  "name": "dsa-mastery-vault",
+  "description": "A structured, personalized DSA learning system for Obsidian. Guides learners through Python, Java, and C++ fundamentals with interview-focused notes, BAD vs GOOD code patterns, and practice drills — all generated one topic at a time.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Manikanta Sandula",
+      "url": "https://manikanta-sandula.vercel.app/"
+    },
+    {
+      "name": "Harshavardhan Saripalli",
+      "url": "https://harshavardhan-saripalli.vercel.app/"
+    }
+  ],
+  "topics": [
+    "dsa",
+    "algorithms",
+    "data-structures",
+    "education",
+    "python",
+    "java",
+    "cpp",
+    "obsidian",
+    "interview-prep",
+    "learning"
+  ],
+  "skill": "skill.md",
+  "homepage": "https://github.com/Manikanta891/dsa-mastery-vault",
+  "license": "MIT"
+}
